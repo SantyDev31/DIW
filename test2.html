@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Paleta CeVIO</title>
+
+<!-- Importación de fuentes de Google -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto+Mono:wght@400;500&family=Electrolize&display=swap" rel="stylesheet">
+
+<style>
+  /* ----- Variables modo oscuro ----- */
+  :root {
+    --bg: #191d28;
+    --card-bg: #32374d;
+    --text: #f5f6fa;
+    --text-secondary: #8cc2f0;
+    --primary: #9267ff;
+    --primary-hover: #7894f7;
+    --secondary: #435271;
+    --accent1: #8cc2f0;
+    --accent2: #86f5fc;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Roboto Mono', monospace; /* Fuente base */
+    margin: 0;
+    padding: 2rem;
+  }
+
+  /* ----- Tamaños de texto ----- */
+  .text-sm { font-size: 0.875rem; } /* ~14px */
+  .text-md { font-size: 1rem; }     /* 16px base */
+  .text-lg { font-size: 1.25rem; }  /* 20px subtítulos */
+  .text-xl { font-size: 1.5rem; }   /* 24px títulos principales */
+
+  /* Escala responsive */
+  @media (min-width: 768px) {
+    .text-sm { font-size: 0.95rem; }
+    .text-md { font-size: 1.125rem; }
+    .text-lg { font-size: 1.375rem; }
+    .text-xl { font-size: 1.75rem; }
+  }
+
+  @media (min-width: 1200px) {
+    .text-sm { font-size: 1rem; }
+    .text-md { font-size: 1.25rem; }
+    .text-lg { font-size: 1.5rem; }
+    .text-xl { font-size: 2rem; }
+  }
+
+  /* ----- Fuentes según propósito ----- */
+  h1, h2 {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1px;
+  }
+
+  p, button {
+    font-family: 'Roboto Mono', monospace;
+  }
+
+  .accent, .accent2, small, .text-sm {
+    font-family: 'Electrolize', sans-serif;
+  }
+
+  /* ----- Estructura general ----- */
+  h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary);
+  }
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+  }
+
+  .card {
+    background-color: var(--card-bg);
+    color: var(--text);
+    padding: 1rem;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s, background-color 0.2s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    background-color: var(--secondary);
+  }
+
+  .card h2 {
+    margin-top: 0;
+    color: var(--text-secondary);
+  }
+
+  .buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+  }
+
+  .btn {
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    background-color: var(--primary);
+    transition: background-color 0.2s;
+  }
+
+  .btn:hover {
+    background-color: var(--primary-hover);
+  }
+
+  .accent {
+    color: var(--accent1);
+    font-weight: bold;
+  }
+
+  .accent2 {
+    color: var(--accent2);
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<h1 class="text-xl">Demo Paleta CeVIO</h1>
+
+<div class="cards">
+  <div class="card">
+    <h2 class="text-lg">Noticia 1</h2>
+    <p class="text-md">Esta es una noticia sobre <span class="accent">CeVIO</span>.</p>
+  </div>
+  <div class="card">
+    <h2 class="text-lg">Arte 1</h2>
+    <p class="text-md">Un ejemplo de obra visual con <span class="accent2">colores vibrantes</span>.</p>
+  </div>
+  <div class="card">
+    <h2 class="text-lg">Canción 1</h2>
+    <p class="text-md">Ejemplo de audio generado con <span class="accent">Coko</span>.</p>
+  </div>
+</div>
+
+<div class="buttons">
+  <button class="btn text-md">Botón Principal</button>
+  <button class="btn text-md" style="background-color: var(--secondary);">Botón Secundario</button>
+</div>
+
+</body>
+</html>

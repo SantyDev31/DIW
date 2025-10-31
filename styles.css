@@ -1,0 +1,70 @@
+:root {
+    --bg-navigation: #101322;
+    --bg-primary: #1A1F33;
+    --bg-secondary: #24304A;
+
+    --text-navigation: #E2E8F0;
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+
+    --accent-primary: #3B5BFF;
+    --accent-secondary: #6A5BFF;
+}
+
+/* Margins */
+.m-1 {
+    margin: 0.5rem;
+}
+.m-2 {
+    margin: 1rem;
+}
+.m-3 {
+    margin: 2rem;
+}
+
+/* Padding */
+.p-1 {
+    padding: 0.5rem;
+}
+.p-2 {
+    padding: 1rem;
+}
+.p-3 {
+    padding: 2rem;
+}
+
+/* Text Sizes */
+.text-sm {
+    font-size: 0.875rem;
+}
+.text-md {
+    font-size: 1rem; 
+}
+.text-lg {
+    font-size: 1.25rem; 
+}
+.text-xl {
+    font-size: 1.5rem; 
+}
+
+/* Text Color */
+.text-navigation {
+    color: var(--text-navigation);
+}
+.text-primary {
+    color: var(--text-primary)
+}
+.text-secondary {
+    color: var(--text-secondary);
+}
+
+/* Background Color */
+.bg-navigation {
+    background-color: var(--bg-navigation);
+}
+.bg-primary {
+    background-color: var(--bg-primary);
+}
+.bg-secondary {
+    background-color: var(--bg-secondary);
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Paleta CeVIO</title>
+<style>
+  /* Variables modo claro */
+  /* :root {
+    --bg: #f5f6fa;
+    --card-bg: #32374d;
+    --text: #f5f6fa;
+    --text-secondary: #8cc2f0;
+    --primary: #9267ff;
+    --primary-hover: #4330fe;
+    --secondary: #435271;
+    --accent1: #8cc2f0;
+    --accent2: #86f5fc;
+  } */
+
+  /* Variables modo oscuro */
+    :root {
+        --bg: #191d28;
+        --card-bg: #32374d;
+        --text: #f5f6fa;
+        --text-secondary: #8cc2f0;
+        --primary: #9267ff;
+        --primary-hover: #7894f7;
+        --secondary: #435271;
+        --accent1: #8cc2f0;
+        --accent2: #86f5fc;
+    }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 2rem;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary);
+  }
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+  }
+
+  .card {
+    background-color: var(--card-bg);
+    color: var(--text);
+    padding: 1rem;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s, background-color 0.2s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    background-color: var(--secondary);
+  }
+
+  .card h2 {
+    margin-top: 0;
+    color: var(--text-secondary);
+  }
+
+  .buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+  }
+
+  .btn {
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    background-color: var(--primary);
+    transition: background-color 0.2s;
+  }
+
+  .btn:hover {
+    background-color: var(--primary-hover);
+  }
+
+  .accent {
+    color: var(--accent1);
+    font-weight: bold;
+  }
+
+  .accent2 {
+    color: var(--accent2);
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<h1>Demo Paleta CeVIO</h1>
+
+<div class="cards">
+  <div class="card">
+    <h2>Noticia 1</h2>
+    <p>Esta es una noticia sobre <span class="accent">CeVIO</span>.</p>
+  </div>
+  <div class="card">
+    <h2>Arte 1</h2>
+    <p>Un ejemplo de obra visual con <span class="accent2">colores vibrantes</span>.</p>
+  </div>
+  <div class="card">
+    <h2>Canción 1</h2>
+    <p>Ejemplo de audio generado con <span class="accent">Coko</span>.</p>
+  </div>
+</div>
+
+<div class="buttons">
+  <button class="btn">Botón Principal</button>
+  <button class="btn" style="background-color: var(--secondary);">Botón Secundario</button>
+</div>
+
+</body>
+</html>
